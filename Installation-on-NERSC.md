@@ -1,6 +1,6 @@
 [Updated by DW on Oct 2nd]
 
-This is rough scatch on how to install PITAS from scratch on NERSC cori. This instruction is mostly based on my memory of setting up NERSC account. So it might not 100% accurate, but it will give some idea what needs to be done.
+This is rough scatch of how to install PITAS from scratch on NERSC cori. This instruction is mostly based on my memory of setting up NERSC account. So it might not 100% accurate, but it will give some idea what needs to be done.
 
 # Set up `bashrc.ext`
 First, we want to load a couple module. Open your '~/.bashrc.ext' and the following statements somewhere in the middle.
