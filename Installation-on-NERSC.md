@@ -55,7 +55,7 @@ You can find the latest version of Enlib here (https://github.com/amaurea/enlib)
 
 **README: If you installed libsharp with gnu compilers**
 
-If you installed libsharp with gnu compilers, which you did if you followed David Alonso's instruction above, you will notice that some modules that depends on libsharp throw errors when you try to compile them with nersc_cori.mk file. This is because the default compiler option on nersc_cori.mk is intel. The workaround is to install these failing modules with gnu compilers. Swap your compile option file to guu.mk and reinstall these particular modules. 
+If you installed libsharp with gnu compilers, which you did if you followed David Alonso's instruction above, you will notice that some modules that depends on libsharp throw errors when you try to run them. This is because the default compiler option on nersc_cori.mk is intel. The workaround is to install these failing modules with gnu compilers. Swap your compile option file to guu.mk and reinstall these particular modules. 
  
 # Installing PITAs
 
