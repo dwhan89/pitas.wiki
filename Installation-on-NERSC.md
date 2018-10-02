@@ -22,7 +22,5 @@ Follow step (1) and step (2) in his instruction guides to install libsharp
 
 # Install Enlib
 
-You can find the latest version of Enlib here (https://github.com/amaurea/enlib).
-
-# Install 
+You can find the latest version of Enlib here (https://github.com/amaurea/enlib). Enlib doesn't provide the nersc compiler option file yet. I have my custom version of it, that works for me. You can find it here (https://github.com/dwhan89/pitas/blob/master/pitas/compile_opts/nersc_cori.mk). 
 
