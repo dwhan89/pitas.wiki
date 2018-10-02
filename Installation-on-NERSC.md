@@ -51,10 +51,19 @@ Follow step (1) and step (2) in his instruction guides to install libsharp
 
 # Install Enlib
 
-You can find the latest version of Enlib here (https://github.com/amaurea/enlib). Enlib doesn't provide the nersc compiler option file yet. I have my custom version of it, that works for me. You can find it here (https://github.com/dwhan89/pitas/blob/master/pitas/compile_opts/nersc_cori.mk). Now follow the installion instruction on Enlib repository to install Enlib.
+You can find the latest version of Enlib here (https://github.com/amaurea/enlib). Enlib doesn't provide the nersc compiler option file yet. I have my custom version, that works for me. You can find it here (https://github.com/dwhan89/pitas/blob/master/pitas/compile_opts/nersc_cori.mk). Now follow the installion instruction on Enlib repository to install Enlib.
 
 **README: If you installed libsharp with gnu compilers**
 
 If you installed libsharp with gnu compilers, which you did if you followed David Alonso's instruction above, you will notice that some modules throw errors when you try to compile them with nersc_cori.mk file. This is because the default compiler option on nersc_cori.mk is intel. The workaround is just to install these failing modules with gnu compilers. Swap your compile option file to guu.mk and reinstall these particular modules. 
  
+# Installing PITAs
 
+```
+  cd <path to pitas>/pitas
+  export PITAS_COMP=<Compiler File> ! ex) export PITAS_COMP=nersc_cori
+                                    ! Check pitas/compile_opts for more options
+  make
+  cd ..
+  pip install -e . --user           ! install python module 
+```
