@@ -14,6 +14,34 @@ First, we want to load a couple module. Open your '~/.bashrc.ext' and the follow
 
 **I remember I had to include numpy manually to my path....? Something to check**
 
+# Reinstall fftw3 (optional)
+
+Technically, you don't need to install fftw3 in order to run PITAS. But, in the absence of fftw3, enlib uses numpy fft routine, which is significantly slower than fftw3 on Cori cluster. There is default installation of fftw3 library and pyfftw. I found that default pyfftw doesn't work (if it does work for you, I don't you recommend you reinstalling it). If you want to proceed, here is a quick instruction.
+
+**You need to compile fftw3 three times, because pyfftw installtion requires all three different versions ("default", "float", "double").**
+
+1. wget http://www.fftw.org/fftw-3.3.6-pl2.tar.gz
+2. tar -zxvf fftw-3.3.6-pl2.tar.gz
+3. cd fftw-3.3.6-pl2/
+4. ./configure --prefix=[path2yourinstdir] --enable-threads --enable-shared
+5. make -j12
+6. make install
+7. ./configure --prefix=[path2yourinstdir] --enable-threads --enable-shared --enable-long-double
+8. make -j12
+9. make install
+10. ./configure --prefix=[path2yourinstdir] --enable-threads --enable-shared --enable-float
+11. make -j12
+12. make install
+
+Update your ~/bashrc.ext to include new installation of fftw library
+
+ex)
+* CPATH="/global/homes/n/dwhan89/fftw-3.3.6/include:$CPATH"
+* LD_LIBRARY_PATH="/global/homes/n/dwhan89/fftw-3.3.6/lib:$LD_LIBRARY_PATH"
+* LIBRARY_PATH="/global/homes/n/dwhan89/fftw-3.3.6/lib:$LIBRARY_PATH"
+
+13. Force reinstall pyfftw with pip following the instruction here (https://stackoverflow.com/questions/33669846/forcing-pip-to-recompile-a-previously-installed-package-numpy-after-switchin)
+
 # Install libsharp
 
 There is a very concise instruction written by David Alonso for installing libsharp on NERSC, which you can find that here (https://github.com/LSSTDESC/NaMaster/blob/master/NERSC_installation.md)
