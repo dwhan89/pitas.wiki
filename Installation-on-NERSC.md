@@ -18,7 +18,7 @@ First, we want to load a couple module. Open your '~/.bashrc.ext' and the follow
 
 Technically, you don't need to install fftw3 in order to run PITAS. But, in the absence of fftw3, enlib uses numpy fft routine, which is significantly slower than fftw3 on Cori cluster. There is default installation of fftw3 library and pyfftw. I found that default pyfftw doesn't work (if it does work for you, I don't you recommend you reinstalling it). If you want to proceed, here is a quick instruction.
 
-**You need to compile fftw3 three times, because pyfftw installtion requires all three different versions ("default", "float", "double").**
+**You need to compile fftw3 three times, because pyfftw installtion requires all three options ("default", "float", "double").**
 
 1. wget http://www.fftw.org/fftw-3.3.6-pl2.tar.gz
 2. tar -zxvf fftw-3.3.6-pl2.tar.gz
