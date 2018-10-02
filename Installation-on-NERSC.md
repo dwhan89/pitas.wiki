@@ -35,9 +35,9 @@ Technically, you don't need to install fftw3 in order to run PITAS. But, in the 
 13. Update your ~/bashrc.ext to include new installation of fftw library
 
 ex)
-* CPATH="/global/homes/n/dwhan89/fftw-3.3.6/include:$CPATH"
-* LD_LIBRARY_PATH="/global/homes/n/dwhan89/fftw-3.3.6/lib:$LD_LIBRARY_PATH"
-* LIBRARY_PATH="/global/homes/n/dwhan89/fftw-3.3.6/lib:$LIBRARY_PATH"
+* CPATH="[path2yourinstdir]/include:$CPATH"
+* LD_LIBRARY_PATH="[path2yourinstdir]/lib:$LD_LIBRARY_PATH"
+* LIBRARY_PATH="[path2yourinstdir]/lib:$LIBRARY_PATH"
 
 14. Force reinstall pyfftw with pip following the instruction here (https://stackoverflow.com/questions/33669846/forcing-pip-to-recompile-a-previously-installed-package-numpy-after-switchin)
 
