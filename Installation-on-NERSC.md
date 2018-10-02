@@ -12,6 +12,8 @@ First, we want to load a couple module. Open your '~/.bashrc.ext' and the follow
 >     module load gsl
 >     module load cfitsio/3.410
 
+**I remember I had to include numpy manually to my path....? Something to check**
+
 # Install libsharp
 
 There is a very concise instruction written by David Alonso for installing libsharp on NERSC, which you can find that here (https://github.com/LSSTDESC/NaMaster/blob/master/NERSC_installation.md)
