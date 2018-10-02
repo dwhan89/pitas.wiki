@@ -12,7 +12,7 @@ First, we want to load a couple module. Open your '~/.bashrc.ext' and the follow
 >     module load gsl
 >     module load cfitsio/3.410
 
-**I remember I had to include numpy manually to my path....? Something to check**
+**I remember I had to include numpy manually to my path....? I am not sure whether this is still the case.**
 
 # Reinstall fftw3 (optional)
 
